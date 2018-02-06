@@ -26,3 +26,13 @@
 |3 |void | notifyDataSourceChanged()| 当数据源发生变化时需要调用该方法通知UI更新|
 |4 |void | showTimetableView()| 显示课表布局；在调用过该方法后需要调用一次changeWeek(...)以，否则第一周显示不出来重叠或交叉课程|
 |5 |void | changeWeek(int week, boolean isCurWeek)| 切换周次；week指要切换的周次，isCurWeek指是否将第一个参数设置为当前周|
+
+### SubjectUtils的部分方法
+
+以下是在V1.0.1 SubjectUtils中新增的方法
+
+| order       | return       | method           | meaning           |
+| :-------------:| :-------------|:-------------| :-------------|
+|1 |`List<SubjectBean>[]` | `getSubjectInitial(List<SubjectBean> dataSource`) | 获取到一周的所有课程，它是一个长度为7的数组，每个元素是一个集合，分别对应着周一-周日的所有课程|
+|2 |`List<SubjectBean>` | `getTodaySubjects(List<SubjectBean> subjectBeans,int curWeek,int day)` | 获取到指定day的有课的课程，返回一个集合。subjectBeans是数据源，curWeek是当前周，day是指星期，0为星期一。。6为周日|
+|3 |`List<SubjectBean>` | `getTodayAllSubjects(List<SubjectBean> subjectBeans,int day`) | 获取到指定day的所有课程，返回一个集合。`subjectBeans`是数据源，`day`是指星期，0为星期一。。6为周日|
