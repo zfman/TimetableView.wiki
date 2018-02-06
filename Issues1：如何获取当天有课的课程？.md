@@ -2,6 +2,10 @@
 
 为此，发布了版本v1.0.1，注意：只更新了android studio的版本，eclipse的版本暂不维护
 
+使用方法如下：
+
+`compile 'com.zhuangfei:TimetableView:1.0.1'`
+
 在SubjectUtils中新增了三个方法
 
 | order       | return       | method           | meaning           |
