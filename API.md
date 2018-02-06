@@ -2,7 +2,7 @@
 
 | order       | return       | method           | meaning           |
 | :-------------:| :-------------|:-------------| :-------------|
-|1 |TimetableView | setDataSource(List<SubjectBean> dataSource) | 设置数据源|
+|1 |TimetableView | `setDataSource(List<SubjectBean> dataSource)` | 设置数据源|
 |2 |TimetableView | setCurWeek(int curWeek) | 设置为当前周；curWeek必须大于0并小于21|
 |3 |TimetableView | setCurWeek(String startTime) | 设置当前周；系统会根据开学时间startTime计算出周次，要求startTime满足`yyyy-MM-dd HH:mm:ss`模式 |
 |4|int | getCurWeek() | 获取当前周|
