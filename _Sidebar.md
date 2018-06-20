@@ -16,10 +16,11 @@
 - [工具类](https://github.com/zfman/TimetableView/wiki/%E5%B7%A5%E5%85%B7%E7%B1%BB)
 
 ### v1.x
-- [下载示例app]()
 - [API](https://github.com/zfman/TimetableView/wiki/API)
+- [Release](https://github.com/zfman/TimetableView/releases)
+- [下载示例app]()
 - [运行效果](https://github.com/zfman/TimetableView/wiki/Demo%E8%BF%90%E8%A1%8C%E6%95%88%E6%9E%9C)
-- [release](https://github.com/zfman/TimetableView/releases)
+- [v1.x使用例子](https://github.com/zfman/TimetableView/wiki/v1.x%E4%BD%BF%E7%94%A8%E4%BE%8B%E5%AD%90)
 - [自定义背景图层](https://github.com/zfman/TimetableView/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E8%83%8C%E6%99%AF%E5%9B%BE%E5%B1%82)
 
 ### About Me
