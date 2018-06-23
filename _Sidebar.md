@@ -3,6 +3,7 @@
 - [下载示例App](https://raw.githubusercontent.com/zfman/TimetableView/master/apks/v2.0.0.apk)
 - [效果图](https://github.com/zfman/TimetableView/wiki/v2.x%E6%95%88%E6%9E%9C%E5%9B%BE)
 - [Javadoc-v2.0.0](http://www.liuzhuangfei.com/github/timetableview/docs/v2.0.0/)
+- [v2.x-ChangeLog](https://github.com/zfman/TimetableView/wiki/v2.x-ChangeLog)
 
 ### v2.x
 - [准备数据源](https://github.com/zfman/TimetableView/wiki/%E6%95%B0%E6%8D%AE%E6%BA%90%E7%9A%84%E5%87%86%E5%A4%87)
