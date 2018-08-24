@@ -4,7 +4,7 @@
 ## 目录
 
 - [最新文档](#最新文档)
-    - [快速开始](#使用文档)
+    - [快速开始](https://github.com/zfman/TimetableView/wiki/%E6%9C%80%E6%96%B0%E6%96%87%E6%A1%A3#%E6%97%A5%E6%9C%9F%E5%BB%B6%E8%BF%9F%E6%98%BE%E7%A4%BA)
     - [Javadocs](#Javadocs)
 - [源码结构](#源码结构)
     - [listener](#listener)
