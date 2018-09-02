@@ -24,20 +24,26 @@
 > 如果你想阅读源码，那么接下来的内容对你是有用的，请仔细阅读，它会带你理清整个控件的大致轮廓，细节你需要到代码或者Javadocs中寻找答案。
 如果对源码不感兴趣，请忽略以下部分。
 
-源码的结构(以最新版为例):
+源码的结构(以`v2.0.3`为例):
 
 - com.zhuangfei.timetable
     - listener
         - ISchedule
         - IWeekView
         - OnDateBuildAdapter
+        - OnFlaglayoutClickAdapter
         - OnItemBuildAdapter
         - OnItemClickAdapter
+        - OnItemLongClickAdapter
         - OnScollViewBuildAdapter
         - OnSlideBuildAdapter
+        - OnSpaceItemClickAdapter
         - OnWeekChangedAdapter
         - OnWeekItemClickedAdapter
         - OnWeekLeftClickedAdapter
+    - operater
+        - AbsOperator
+        - SimpleOperator
     - model
         - Schedule
         - ScheduleColorPool
@@ -75,6 +81,9 @@ Schedule表示一个课程实体，有以下几点需要注意：
 - name、room等String型变量如果未设置，默认返回`""`
 - 可以通过`setExtras()` 、`putExtras()` 、`getExtras()`来设置、添加、获取一些额外信息
 
+### operator
+该包存放具体的课表业务实现类，`TimetableView`中只涉及属性的设置，具体实现由`SimpleOperator`实现
+
 ### utils
 该包存放一些全局的工具方法
 
@@ -92,7 +101,7 @@ Schedule表示一个课程实体，有以下几点需要注意：
 
 **视图创建、更新**
 
-对视图的创建、更新的方法有以下几个：
+主要的方法有以下几个：
 
 - showDateView()：将日期栏设为可见状态
 - hideDateView()：将日期栏设为隐藏状态
