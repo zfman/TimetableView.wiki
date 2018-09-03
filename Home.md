@@ -12,14 +12,14 @@
 > 你将了解到该控件用法的方方面面，点击`快速开始`按钮体验吧
 
 - [快速开始](https://github.com/zfman/TimetableView/wiki/%E6%9C%80%E6%96%B0%E6%96%87%E6%A1%A3)
-- [Javadocs-v2.0.4](http://www.liuzhuangfei.com/github/timetableview/docs/v2.0.4/)
+- [Javadocs](http://www.liuzhuangfei.com/github/timetableview/docs/v2.0.4/)
 
 ## 源码结构
 
 > 如果你想阅读源码，那么接下来的内容对你是有用的，请仔细阅读，它会带你理清整个控件的大致轮廓，细节你需要到代码或者Javadocs中寻找答案。
 如果对源码不感兴趣，请忽略以下部分。
 
-源码的结构(以`v2.0.4`为例):
+源码的结构:
 
 - com.zhuangfei.timetable
     - listener
