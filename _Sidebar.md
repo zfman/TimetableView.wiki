@@ -1,10 +1,10 @@
 ﻿### Resource
 
-- [下载示例App](https://raw.githubusercontent.com/zfman/TimetableView/master/apks/v2.0.5.apk)
+- [下载示例App](https://raw.githubusercontent.com/zfman/TimetableView/master/apks/v2.0.6.apk)
 - [效果图](https://github.com/zfman/TimetableView/wiki/v2.x%E6%95%88%E6%9E%9C%E5%9B%BE)
 - [版本说明](https://github.com/zfman/TimetableView/wiki/%E7%89%88%E6%9C%AC%E8%AF%B4%E6%98%8E)
 
-### 最新文档 `v2.0.5`
+### 最新文档
 
 - [最新使用指南](https://github.com/zfman/TimetableView/wiki/%E6%9C%80%E6%96%B0%E6%96%87%E6%A1%A3)
 - [Javadocs](http://www.liuzhuangfei.com/github/timetableview/docs/v2.0.4/)
