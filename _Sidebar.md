@@ -17,6 +17,9 @@
 - [v1.x与v2.x的对比](https://github.com/zfman/TimetableView/wiki/v1.x%E4%B8%8Ev2.x%E7%9A%84%E5%AF%B9%E6%AF%94)
 
 ### 关于我
-- [csdn](https://blog.csdn.net/lzhuangfei)
-- [github](https://github.com/zfman)
-- `QQ:1193600556`
+- 刘壮飞，目前大四
+- 目前学习方向：Android，php和网页也会一点
+- 欢迎大家找我交流技术，共同学习进步
+- QQ：1193600556
+- 酷安ID：@zhuangfei
+- [掘金博客：@壮飞](https://juejin.im/user/5ae25aa65188256717760523/posts)
